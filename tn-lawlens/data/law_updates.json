@@ -1,0 +1,25 @@
+{
+  "feed_version": "2026.12.03",
+  "last_checked": "2026-12-03T12:30:00+05:30",
+  "new_statutes": [
+    {
+      "id": "tn_clinical_1997",
+      "act_name": "Tamil Nadu Private Clinical Establishments (Regulation) Act, 1997",
+      "act_year": 1997,
+      "jurisdiction": "TN",
+      "section_number": "Section 3 & Section 5",
+      "marginal_note": "Mandatory registration & regulation of private clinical establishments in Tamil Nadu",
+      "plain_en": "No person shall carry on a private clinical establishment in Tamil Nadu without registration and compliance with minimum standards prescribed by the Competent Authority.",
+      "plain_ta": "தமிழ்நாட்டில் தனியார் மருத்துவமனைகள் மற்றும் கிளினிக்குகள் உரிய பதிவு மற்றும் தரநிலை இன்றி செயல்படக் கூடாது.",
+      "full_text": "Requires registration of every private clinical establishment in Tamil Nadu with the Competent Authority and empowers inspection and suspension for non-compliance.",
+      "source_url": "https://www.indiacode.nic.in/handle/123456789/2507/browse?type=shorttitle&sort_by=3&order=ASC&rpp=10&etal=-1&null=&offset=237",
+      "in_force": true,
+      "effective_date": "1997-02-14",
+      "amendment_history": "TN Act 4 of 1997; amended by TN Act 19 of 2018.",
+      "taxonomy": ["consumer", "healthcare", "tn_state"],
+      "keywords_ta": ["மருத்துவமனை", "சிகிச்சை", "கிளினிக்"],
+      "verified": true
+    }
+  ],
+  "new_cases": []
+}

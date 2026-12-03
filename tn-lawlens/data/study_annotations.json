@@ -1,0 +1,92 @@
+[
+  {
+    "provision_id": "tnrrlt_21",
+    "eli1_en": "Think of TNRRRLT Act 2017 like a mandatory written contract rule: in Tamil Nadu, a handshake rental is no longer enough. If there's no written, registered agreement, the landlord can ask the Rent Court for quick eviction under S. 21(2)(a) without arguing over who refused to sign.",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: தமிழ்நாட்டில் வாடகை ஒப்பந்தம் எழுத்துப்பூர்வமாகப் பதிவு செய்யப்பட வேண்டும். எழுத்துப்பூர்வ ஒப்பந்தம் இல்லாவிட்டால், யார் தவறு செய்தார்கள் என்று விசாரிக்காமல் பிரிவு 21(2)(a)-ன் கீழ் வாடகை நீதிமன்றம் காலி செய்ய உத்தரவிடலாம்.",
+    "counter_argument": "Tenant Counsel can argue that the tenancy predates the 2017 Act and the landlord deliberately avoided registration, or that the Rent Authority portal failed, though Madras HC in S. Srinivasan v. G. Sridhar (2024) strictly limited inquiry into fault under S. 21(2)(a).",
+    "moot_prompt": "Argue whether a Rent Court must reject an eviction petition under S. 21(2)(a) TNRRRLT Act when the landlord himself refused to sign the draft agreement sent by the tenant via WhatsApp.",
+    "drill_question": "Under which section of the TNRRRLT Act, 2017 does failure to execute a written tenancy agreement trigger summary eviction, as held in S. Srinivasan v. G. Sridhar (2024)?",
+    "drill_options": ["Section 21(2)(a)", "Section 10(2)(i)", "Section 54", "Section 131"],
+    "drill_answer": "Section 21(2)(a)"
+  },
+  {
+    "provision_id": "tn_exorbitant_3",
+    "eli1_en": "Tamil Nadu's anti-Kandhuvatti law (2003) makes predatory daily/hourly interest a crime (up to 3 years jail). Catch for exam & moot: if the loan is over Rs. 10,000 and backed by a promissory note or cheque (negotiable instrument), Madras HC says S. 3 may not apply!",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: கந்துவட்டி, மீட்டர் வட்டி வசூலிப்பது 2003 சட்டப்படி 3 ஆண்டு சிறை தண்டனைக்குரிய குற்றம். ஆனால் ரூ.10,000-க்கு மேல் புரோநோட்/காசோலை மூலம் கடன் பெற்றிருந்தால் பிரிவு 3 பொருந்தாது என சென்னை உயர்நீதிமன்றம் கூறியுள்ளது.",
+    "counter_argument": "Lender's counsel relies on Dr. L. Palaniappan (Madras HC, 2025) to quash FIR if the transaction exceeds Rs. 10,000 on a negotiable instrument; Borrower's counsel distinguishes coerced blank cheques obtained after oral Kandhuvatti lending.",
+    "moot_prompt": "Debate whether a financier who took blank signed cheques as security for a Rs. 50,000 daily-interest loan is shielded by the negotiable instrument exception in Dr. L. Palaniappan (2025).",
+    "drill_question": "In Dr. L. Palaniappan v. State (Madras HC, 2025), why did the Court hold Section 3 of the TN Prohibition of Charging Exorbitant Interest Act, 2003 inapplicable?",
+    "drill_options": [
+      "Loan exceeded Rs. 10,000 on a negotiable instrument",
+      "The Act was repealed in 2013",
+      "Interest was below 12% per annum",
+      "Only commercial banks are covered"
+    ],
+    "drill_answer": "Loan exceeded Rs. 10,000 on a negotiable instrument"
+  },
+  {
+    "provision_id": "tn_eve_teasing_4",
+    "eli1_en": "Section 4 of TN's 1998 Harassment of Woman Act punishes street/public-place harassment. Key Madras HC rule: 'any other place' means a public place (ejusdem generis), so harassment inside a private home goes under BNS S. 74 instead of TN Act S. 4.",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: தமிழ்நாடு 1998 பெண்கள் துன்புறுத்தல் தடுப்புச் சட்டம் பிரிவு 4 பொது இடங்களில் (பேருந்து நிறுத்தம், சாலை) நடக்கும் துன்புறுத்தலுக்குப் பொருந்தும். தனியார் வீட்டிற்குள் நடந்தால் BNS பிரிவு 74 பொருந்தும்.",
+    "counter_argument": "Defence cites M.R. Sivaramakrishnan (Madras HC, 2022) using ejusdem generis to quash S. 4 charges inside a private dwelling; Prosecution counters that shared apartment corridors or porches accessible to the public satisfy S. 4.",
+    "moot_prompt": "Argue whether a semi-open apartment staircase accessible to delivery workers constitutes 'any other place' under Section 4 of the TN Prohibition of Harassment of Woman Act, 1998.",
+    "drill_question": "What principle of statutory interpretation did the Madras HC apply in M.R. Sivaramakrishnan (2022) to limit Section 4 of the 1998 TN Act to public places?",
+    "drill_options": ["Ejusdem generis", "Mischief rule", "Pith and substance", "Res judicata"],
+    "drill_answer": "Ejusdem generis"
+  },
+  {
+    "provision_id": "bsa_63",
+    "eli1_en": "Under BSA 2023 Section 63 (the new version of Evidence Act 65B), a WhatsApp screenshot alone is not enough in court! You need a Section 63(4) certificate with the file's SHA-256 hash value (Part A) plus an expert's signature (Part B).",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: BSA 2023 பிரிவு 63-ன் கீழ் வாட்ஸ்அப் ஸ்கிரீன்ஷாட் மட்டும் நீதிமன்றத்தில் செல்லாது. Hash value உடன் பிரிவு 63(4) சான்றிதழ் (Part A & Part B) இணைக்க வேண்டும்.",
+    "counter_argument": "Opposing counsel objects to uncertified screenshots lacking SHA-256 hash values and Part B expert certification; proponent seeks leave to cure procedural defect before trial closure citing Arjun Panditrao principles.",
+    "moot_prompt": "Argue admissibility of WhatsApp voice notes where Part A was filed by the complainant with a hash value, but Part B was signed by a non-certified IT technician.",
+    "drill_question": "Which new requirement did Section 63(4) of the Bharatiya Sakshya Adhiniyam, 2023 add compared to old Section 65B of the Indian Evidence Act?",
+    "drill_options": [
+      "Mandatory hash value in Part A and expert signature in Part B",
+      "Notarization by a Sub-Registrar",
+      "Approval by the High Court Registrar",
+      "Oral testimony of two police constables"
+    ],
+    "drill_answer": "Mandatory hash value in Part A and expert signature in Part B"
+  },
+  {
+    "provision_id": "bns_318",
+    "eli1_en": "BNS Section 318 (replacing IPC 415/420) is all about timing: the accused must have intended to cheat *at the exact moment* they took the money/property. If they meant to pay at first and later went broke, that's a civil contract dispute, not criminal cheating.",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: BNS பிரிவு 318 (பழைய IPC 420) மோசடி குற்றத்திற்கு, பணம் வாங்கும்போதே ஏமாற்றும் எண்ணம் இருந்திருக்க வேண்டும். பின்னர் தொழில் நஷ்டத்தால் பணம் கொடுக்க முடியாவிட்டால் அது சிவில் வழக்காகும்.",
+    "counter_argument": "Accused argues mere breach of contract/non-payment without dishonest intention at inception; Complainant points to immediate diversion of funds or false title representations.",
+    "moot_prompt": "Argue whether taking Rs. 10 lakh advance on a plot already mortgaged to a bank satisfies dishonest inducement at inception under BNS S. 318(4).",
+    "drill_question": "What is the essential mens rea timing requirement for cheating under BNS Section 318 (replacing IPC 420)?",
+    "drill_options": [
+      "Dishonest intention must exist at the time of inducement/inception",
+      "Dishonest intention can arise 2 years after delivery",
+      "Strict liability without mens rea",
+      "Only written contracts can be cheated"
+    ],
+    "drill_answer": "Dishonest intention must exist at the time of inducement/inception"
+  },
+  {
+    "provision_id": "tpa_54",
+    "eli1_en": "Transfer of Property Act S. 54 + Suraj Lamp (SC, 2011): Buying land in Tamil Nadu via an unregistered Sale Agreement or GPA does NOT make you the owner! Only a registered Sale Deed transfers legal title.",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: சொத்து பரிமாற்றச் சட்டம் பிரிவு 54 மற்றும் Suraj Lamp வழக்கின்படி, பதிவு செய்யப்படாத விற்பனை ஒப்பந்தம் அல்லது GPA மூலம் சொத்து உரிமை மாறாது; பதிவு செய்யப்பட்ட கிரயப் பத்திரம் அவசியம்.",
+    "counter_argument": "GPA holder claims protection of possession under S. 53A (part performance) or seeks specific performance; Title holder relies on Suraj Lamp (2011) and S. 54 registration mandate.",
+    "moot_prompt": "Argue whether a buyer in possession under an unregistered 2015 Sale Agreement + GPA can resist eviction by a subsequent registered purchaser.",
+    "drill_question": "What did the Supreme Court hold in Suraj Lamp & Industries v. State of Haryana (2011) regarding GPA/Agreement-to-Sell transactions?",
+    "drill_options": [
+      "GPA/SA/Will transactions do not convey legal title to immovable property",
+      "GPA is equivalent to a registered sale deed after 5 years",
+      "Registration is optional below Rs. 10 lakh",
+      "Oral sale is valid in urban Tamil Nadu"
+    ],
+    "drill_answer": "GPA/SA/Will transactions do not convey legal title to immovable property"
+  },
+  {
+    "provision_id": "tn_survey_11",
+    "eli1_en": "In TN boundary disputes, you don't jump straight to a High Court writ if the Taluk Surveyor hasn't finished or if you haven't appealed to the Head Surveyor under S. 11 of the 1923 Act. Madras HC checks whether you used the S. 11 appeal first.",
+    "eli1_ta": "முதலாம் ஆண்டு மாணவருக்கான எளிய விளக்கம்: தமிழ்நாட்டில் நில எல்லைத் தகராறில், சர்வேயர் அளவீட்டில் ஆட்சேபனை இருந்தால் பிரிவு 11-ன் கீழ் தலைமை சர்வேயரிடம் (Head Surveyor) மேல்முறையீடு செய்ய வேண்டும்.",
+    "counter_argument": "State/Respondent argues writ petition is premature due to alternative statutory remedy under S. 11 & civil suit under S. 14; Petitioner argues Surveyor refused to act despite fee payment.",
+    "moot_prompt": "Argue maintainability of a Writ of Mandamus under Art. 226 when an alternate appeal lies before the Head Surveyor under S. 11 of the TN Survey and Boundaries Act, 1923.",
+    "drill_question": "Under which section of the Tamil Nadu Survey and Boundaries Act, 1923 can an aggrieved landowner appeal against a boundary determination?",
+    "drill_options": ["Section 11", "Section 482", "Section 25F", "Section 318"],
+    "drill_answer": "Section 11"
+  }
+]

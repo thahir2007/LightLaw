@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fp_01_tenancy_en",
+    "language": "en",
+    "title": "Chennai Oral Tenancy Eviction Dispute",
+    "fact_pattern": "Arun has been living in a rented flat in Adyar, Chennai since 2021 paying Rs. 18,000/month via UPI. There is no written or registered rental agreement. His landlord now demands Rs. 28,000/month and threatened to cut electricity unless he vacates in 10 days.",
+    "expected_issues": ["Unregistered Tenancy & Summary Eviction Risk", "Rent Authority Jurisdiction"],
+    "expected_provisions": ["tnrrlt_21"],
+    "expected_cases": ["case_srinivasan_sridhar_2024", "case_srikanth_dhanasekaran_2025"]
+  },
+  {
+    "id": "fp_02_tenancy_ta",
+    "language": "ta",
+    "title": "சென்னை வாடகை ஒப்பந்தம் இல்லாத வீடு காலி வழக்கு",
+    "fact_pattern": "அருண் 2021 முதல் சென்னை அடையாறில் மாதம் ரூ.18,000 வாடகைக்கு வசித்து வருகிறார். எழுத்துப்பூர்வ வாடகை ஒப்பந்தம் பதிவு செய்யப்படவில்லை. வீட்டு உரிமையாளர் இப்போது ரூ.28,000 கேட்டு, 10 நாட்களில் காலி செய்யாவிட்டால் மின்சாரத்தை துண்டிப்பதாக மிரட்டுகிறார்.",
+    "expected_issues": ["Unregistered Tenancy & Summary Eviction Risk", "Rent Authority Jurisdiction"],
+    "expected_provisions": ["tnrrlt_21"],
+    "expected_cases": ["case_srinivasan_sridhar_2024"]
+  },
+  {
+    "id": "fp_03_kandhuvatti_en",
+    "language": "en",
+    "title": "Madurai Daily-Interest (Kandhuvatti) Jewel Pledge",
+    "fact_pattern": "Meena borrowed Rs. 8,000 from a local financier in Madurai by pledging her gold chain, agreeing orally to pay 10% weekly interest. When she tried to repay the principal plus reasonable interest, the financier demanded Rs. 35,000 and threatened her outside her house.",
+    "expected_issues": ["Exorbitant Interest (Kandhuvatti) & Criminal Threat", "Special Court Deposit Remedy"],
+    "expected_provisions": ["tn_exorbitant_3", "bnss_173"],
+    "expected_cases": ["case_sekar_choudhary_2025", "case_palaniappan_2025"]
+  },
+  {
+    "id": "fp_04_kandhuvatti_ta",
+    "language": "ta",
+    "title": "மதுரை கந்துவட்டி மற்றும் நகை மீட்பு",
+    "fact_pattern": "மீனா மதுரையில் உள்ள ஒரு நிதி நிறுவனத்திடம் நகை அடகு வைத்து ரூ.8,000 கடன் வாங்கினார். வாரத்திற்கு 10% கந்துவட்டி கேட்கிறார்கள். அசல் பணத்தை திருப்பித் தரச் சென்றபோது ரூ.35,000 கேட்டு மிரட்டி நகையைத் தர மறுக்கிறார்கள்.",
+    "expected_issues": ["Exorbitant Interest (Kandhuvatti) & Criminal Threat"],
+    "expected_provisions": ["tn_exorbitant_3"],
+    "expected_cases": ["case_sekar_choudhary_2025"]
+  },
+  {
+    "id": "fp_05_property_gpa",
+    "language": "en",
+    "title": "Unregistered GPA Plot Purchase & Boundary Encroachment",
+    "fact_pattern": "Karthik bought a 1,200 sq.ft residential plot near Tambaram in 2018 solely through an unregistered Agreement to Sell and General Power of Attorney (GPA) without executing a registered Sale Deed. Now his neighbour has built a compound wall encroaching 3 feet into the plot, and the Taluk Surveyor has not acted on his patta survey request.",
+    "expected_issues": ["Lack of Registered Title under GPA Sale", "Boundary Survey & Encroachment"],
+    "expected_provisions": ["tpa_54", "tn_survey_11", "cpc_o39r1"],
+    "expected_cases": ["case_suraj_lamp_2011", "case_karthik_survey_2026"]
+  },
+  {
+    "id": "fp_06_harassment_public_vs_private",
+    "language": "en",
+    "title": "College Bus-Stop Harassment & WhatsApp Evidence",
+    "fact_pattern": "A college student in Coimbatore was repeatedly stalked and verbally harassed by a stranger at the Gandhipuram bus stop, and also received threatening WhatsApp voice notes. She took screenshots of the WhatsApp messages and wants to file an FIR, but the local police station refused to register it saying it happened outside their jurisdiction.",
+    "expected_issues": ["Public Place Harassment of Woman", "Zero FIR Refusal by Police", "Admissibility of WhatsApp Electronic Evidence"],
+    "expected_provisions": ["tn_eve_teasing_4", "bnss_173", "bsa_63", "bns_74"],
+    "expected_cases": ["case_sivaramakrishnan_2022", "case_lalita_kumari_2013"]
+  },
+  {
+    "id": "fp_07_workplace_posh",
+    "language": "en",
+    "title": "Chennai IT Startup Workplace Harassment & Retrenchment",
+    "fact_pattern": "Priya worked at a 35-employee software firm in OMR, Chennai for 2 years. After she complained about inappropriate remarks by her team lead, the company neither constituted an Internal Committee nor investigated, and terminated her overnight without 1 month notice or retrenchment compensation.",
+    "expected_issues": ["Workplace Sexual Harassment & Missing Internal Committee", "Unlawful Retrenchment Without Notice/Compensation"],
+    "expected_provisions": ["posh_9", "ida_25f"],
+    "expected_cases": ["case_vishaka_1997"]
+  },
+  {
+    "id": "fp_08_cheating_civil_vs_criminal",
+    "language": "en",
+    "title": "Double Sale of Land & Police Arrest Safeguards",
+    "fact_pattern": "Suresh sold his agricultural land in Thanjavur to A via registered deed, and 3 months later dishonestly concealed that sale and took Rs. 15 lakh advance from B pretending he still owned the land. Police registered an FIR under cheating and threatened immediate arrest without issuing a notice of appearance.",
+    "expected_issues": ["Dishonest Concealment / Cheating", "Police Arrest Safeguards & Anticipatory Bail"],
+    "expected_provisions": ["bns_318", "bnss_35", "bnss_482"],
+    "expected_cases": ["case_arnesh_kumar_2014"]
+  },
+  {
+    "id": "fp_09_easement_pathway",
+    "language": "bilingual",
+    "title": "Village Pathway Obstruction (22 Years Use) — ஈஸ்மென்ட்",
+    "fact_pattern": "For the past 22 years, Selvam's family in Salem has openly and peacefully used a 6-foot pathway across adjacent land and a Panchayat road to reach their farm. Last week, a builder erected a wall blocking both the pathway and the Panchayat road without planning permission.",
+    "expected_issues": ["Prescriptive Easement Right of Way (20+ Years)", "Panchayat Public Road Obstruction & Unauthorized Construction"],
+    "expected_provisions": ["easements_15", "tn_panchayats_131", "tn_tcp_56", "cpc_o39r1"],
+    "expected_cases": ["case_satyam_infoway_2004"]
+  },
+  {
+    "id": "fp_10_groundwater_repeal_trap",
+    "language": "en",
+    "title": "Borewell Extraction & Repealed TN Groundwater Act Trap",
+    "fact_pattern": "A packaged drinking water unit in Tiruvallur is extracting deep groundwater for commercial tankers, drying up neighbouring village wells. A student wants to invoke the Tamil Nadu Groundwater (Development and Management) Act, 2003 and file a writ in Madras High Court.",
+    "expected_issues": ["Temporal Validity Trap: Repealed TN Groundwater Act 2003", "Environmental Right to Water under Art. 21/226"],
+    "expected_provisions": ["tn_groundwater_repeal", "const_226"],
+    "expected_cases": ["case_vellore_citizens_1996"]
+  }
+]

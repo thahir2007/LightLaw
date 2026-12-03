@@ -1,0 +1,12 @@
+[
+  {"term_en": "First Information Report (FIR) / Zero FIR", "term_ta": "முதல் தகவல் அறிக்கை (FIR / Zero FIR)", "statute": "BNSS, 2023 — Section 173", "note": "Can be lodged at any police station regardless of jurisdiction; free copy mandatory."},
+  {"term_en": "Anticipatory Bail", "term_ta": "முன்ஜாமீன்", "statute": "BNSS, 2023 — Section 482", "note": "Pre-arrest bail application before Sessions Court or Madras High Court."},
+  {"term_en": "Exorbitant Interest (Kandhuvatti)", "term_ta": "கந்துவட்டி / மீட்டர் வட்டி", "statute": "TN Exorbitant Interest Act, 2003 — S. 3", "note": "Prohibits daily/hourly/usurious interest rates above statutory ceiling."},
+  {"term_en": "Electronic Evidence Certificate", "term_ta": "மின்னணு ஆதாரச் சான்றிதழ்", "statute": "BSA, 2023 — Section 63(4)", "note": "Requires SHA-256 hash value (Part A) and expert certification (Part B)."},
+  {"term_en": "Written Tenancy Agreement", "term_ta": "பதிவு செய்யப்பட்ட வாடகை ஒப்பந்தம்", "statute": "TNRRRLT Act, 2017 — Section 4(2)", "note": "Mandatory written & Rent-Authority-registered agreement in Tamil Nadu."},
+  {"term_en": "Boundary Survey & FMB", "term_ta": "நில அளவை மற்றும் புலப்படம் (FMB)", "statute": "TN Survey & Boundaries Act, 1923 — Ss. 5, 11", "note": "Taluk Surveyor demarcates patta land; S. 11 appeal lies to Head Surveyor."},
+  {"term_en": "Prescriptive Easement", "term_ta": "நடைபாதை / அனுபவ உரிமை (Easement)", "statute": "Indian Easements Act, 1882 — Section 15", "note": "20 years open, peaceable, uninterrupted enjoyment as of right."},
+  {"term_en": "Temporary Injunction", "term_ta": "தற்காலிகத் தடையுத்தரவு", "statute": "CPC, 1908 — Order XXXIX Rules 1 & 2", "note": "Preserves status quo pending civil suit."},
+  {"term_en": "Retrenchment Compensation", "term_ta": "பணிநீக்க இழப்பீடு", "statute": "Industrial Disputes Act, 1947 — Section 25F", "note": "1 month notice + 15 days' pay per completed year for 240+ days service."},
+  {"term_en": "Legal Aid (DLSA / TNSLSA)", "term_ta": "இலவச சட்ட உதவி (DLSA)", "statute": "Legal Services Authorities Act, 1987 — S. 12", "note": "Free advocate & Lok Adalat mediation via District Legal Services Authority."}
+]

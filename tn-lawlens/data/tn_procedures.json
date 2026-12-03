@@ -1,0 +1,68 @@
+[
+  {
+    "id": "proc_taluk_survey",
+    "title": "Taluk Survey & Boundary Demarcation (Patta / FMB)",
+    "title_ta": "வட்டாட்சியர் நில அளவை மற்றும் எல்லை நிர்ணயம்",
+    "authority": "Tahsildar / Taluk Head Surveyor (Tamil Nadu Revenue Department)",
+    "statute_ref": "Tamil Nadu Survey and Boundaries Act, 1923 (Ss. 5, 10, 11)",
+    "steps": [
+      "Collect Patta, Chitta, Adangal, Field Measurement Book (FMB) sketch, and registered Sale Deed.",
+      "Submit online e-Sevai / TamilNilam application for boundary survey with prescribed challan fee.",
+      "Attend on-site Taluk Surveyor inspection with adjacent boundary owners present.",
+      "If aggrieved by boundary fixation, file statutory appeal before Head Surveyor within 3 months under S. 11."
+    ],
+    "dlsa_note": "If boundary encroachment involves threats or indigent litigants, approach the District Legal Services Authority (DLSA) for free mediation/counsel."
+  },
+  {
+    "id": "proc_rent_authority",
+    "title": "Rent Authority & Rent Court Pathway (TNRRRLT Act, 2017)",
+    "title_ta": "வாடகை ஆணையம் மற்றும் வாடகை நீதிமன்ற நடைமுறை",
+    "authority": "Rent Authority / Rent Court (Sub-Collector / District Munsif)",
+    "statute_ref": "TNRRRLT Act, 2017 (Ss. 4, 21(2)(a))",
+    "steps": [
+      "Check whether a written tenancy agreement is registered on the TN Rent Authority portal (tenancy.tn.gov.in).",
+      "Issue formal written notice detailing arrears or non-execution of Section 4(2) agreement.",
+      "File RLTOP (Rent Control Original Petition) before the designated Rent Court for summary eviction or deposit of rent."
+    ],
+    "dlsa_note": "Tenants facing illegal utility disconnection or forcible eviction without Rent Court order can seek immediate DLSA/Advocate assistance."
+  },
+  {
+    "id": "proc_kandhuvatti",
+    "title": "Exorbitant Interest (Kandhuvatti) Complaint & Special Court Deposit",
+    "title_ta": "கந்துவட்டி புகார் மற்றும் சிறப்பு நீதிமன்ற நடைமுறை",
+    "authority": "Local Police Station / Designated Special Court (City Civil / Sub-Court)",
+    "statute_ref": "TN Prohibition of Charging Exorbitant Interest Act, 2003 (Ss. 3, 4, 5, 8)",
+    "steps": [
+      "Preserve loan receipts, WhatsApp/call threats (prepare BSA S. 63 certificate), and pledge slips.",
+      "Lodge criminal complaint under Ss. 3 & 4 at the Police Station (or SP/Madras HC direction under BNSS S. 173).",
+      "Simultaneously file a petition under S. 5/8 before the Special Court to deposit principal + lawful interest and redeem pledged jewels."
+    ],
+    "dlsa_note": "Note Madras HC distinction (Dr. L. Palaniappan, 2025): negotiable instruments > Rs. 10,000 may fall outside S. 3 criminal bar — consult DLSA/Advocate."
+  },
+  {
+    "id": "proc_fir_bnss",
+    "title": "Cognizable Offence FIR / Zero FIR / e-FIR (BNSS 2023)",
+    "title_ta": "முதல் தகவல் அறிக்கை (FIR / Zero FIR / e-FIR)",
+    "authority": "Officer-in-Charge of Police Station / Superintendent of Police / Judicial Magistrate",
+    "statute_ref": "Bharatiya Nagarik Suraksha Sanhita, 2023 (S. 173)",
+    "steps": [
+      "Report cognizable offence orally, in writing, or electronically (e-FIR must be signed within 3 days) at ANY station (Zero FIR).",
+      "Obtain a free copy of the FIR forthwith under S. 173(2).",
+      "If police refuse to register FIR, send substance by post to the Superintendent of Police under S. 173(4), then apply to Magistrate."
+    ],
+    "dlsa_note": "Free legal aid at police stations and remand courts is available 24/7 via DLSA Remand Advocates."
+  },
+  {
+    "id": "proc_dlsa_tnslsa",
+    "title": "TNSLSA / DLSA Free Legal Aid & Lok Adalat Pathway",
+    "title_ta": "தமிழ்நாடு மாநில சட்டப் பணிகள் ஆணைக்குழு (TNSLSA / DLSA) இலவச சட்ட உதவி",
+    "authority": "Tamil Nadu State Legal Services Authority (High Court Campus, Chennai) & District LSA",
+    "statute_ref": "Legal Services Authorities Act, 1987 (S. 12)",
+    "steps": [
+      "Eligible persons (women, children, SC/ST, industrial workmen, victims of trafficking/disaster, or income below threshold) qualify for free legal aid.",
+      "Visit the Taluk Legal Services Committee (TLSC), District Court DLSA, or TNSLSA helpline (15100).",
+      "For compoundable civil/compoundable criminal/cheque/matrimonial disputes, request Pre-Litigation Lok Adalat mediation."
+    ],
+    "dlsa_note": "TN LawLens always routes laypersons to DLSA or a Bar Council-enrolled Advocate — never attempt self-representation in complex matters without counsel."
+  }
+]

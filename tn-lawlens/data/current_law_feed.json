@@ -1,0 +1,57 @@
+{
+  "weekly_digest": {
+    "week_label": "Weekly 'What Changed' Digest — Tamil Nadu & Central Law (Dec 2026)",
+    "summary": "Key takeaways for TN law students: (1) Supreme Court upheld mandatory hash values under BSA S. 63(4); (2) Madras HC reiterated strict summary eviction under TNRRRLT S. 21(2)(a) when written agreements are absent; (3) Madras HC clarified Head Surveyor appeals under TN Survey & Boundaries Act S. 11.",
+    "action_items": [
+      "Update moot memorials to cite BSA S. 63(4) instead of IEA S. 65B for digital evidence.",
+      "Verify whether loan disputes exceed Rs. 10,000 on a negotiable instrument before invoking TN Exorbitant Interest Act S. 3."
+    ]
+  },
+  "items": [
+    {
+      "id": "feed_bsa_63_2026",
+      "category": "Supreme Court",
+      "date": "2026-11-18",
+      "title": "BSA Section 63(4) Hash Value & Expert Part B Certificate Upheld",
+      "summary": "Electronic records (WhatsApp, CCTV, email) require Part A (party declaration with SHA-256 hash value) and Part B (expert declaration) under BSA 2023 S. 63(4).",
+      "impact_tn": "Trial courts in Tamil Nadu now scrutinize hash values at the threshold; remind litigants to preserve original devices.",
+      "source_url": "https://vmls.edu.in/blogs/electronic-evidence-bharatiya-sakshya-adhiniyam-section-63-certificate"
+    },
+    {
+      "id": "feed_karthik_survey_2026",
+      "category": "Madras High Court",
+      "date": "2026-10-06",
+      "title": "Patta Land Survey & Statutory Appeal Under TN Survey Act S. 11",
+      "summary": "In Karthik K v. District Collector, Madras HC directed survey in the presence of parties and highlighted the statutory appellate remedy before the Head Surveyor under S. 11.",
+      "impact_tn": "Exhaust Taluk Surveyor application and S. 11 Head Surveyor appeal before filing Art. 226 writs.",
+      "source_url": "https://indiankanoon.org/doc/18091904/"
+    },
+    {
+      "id": "feed_tnrrlt_2026",
+      "category": "Madras High Court",
+      "date": "2026-08-24",
+      "title": "TNRRRLT Act S. 21(2)(a): Unregistered Post-2017 Tenancy Agreements",
+      "summary": "In B. Sundar Anand v. T. Meharaj Banu & S. Srinivasan v. G. Sridhar, Madras HC reinforced that non-registration under S. 4(2) triggers summary eviction jurisdiction under S. 21(2)(a).",
+      "impact_tn": "Always check Rent Authority registration status on tenancy.tn.gov.in first.",
+      "source_url": "https://indiankanoon.org/doc/37788342/"
+    },
+    {
+      "id": "feed_palaniappan_2025",
+      "category": "Madras High Court",
+      "date": "2025-04-16",
+      "title": "TN Exorbitant Interest Act S. 3 Bar on Negotiable Instruments > Rs. 10,000",
+      "summary": "Dr. L. Palaniappan v. State clarified that loans above Rs. 10,000 advanced on negotiable instruments fall outside S. 3 criminal prosecution.",
+      "impact_tn": "Check whether the borrower signed a promissory note/cheque above Rs. 10,000 before advising on criminal remedies.",
+      "source_url": "https://indiankanoon.org/doc/157068693/"
+    },
+    {
+      "id": "feed_groundwater_reminder",
+      "category": "TN Statute Alert",
+      "date": "2013-09-14",
+      "title": "Temporal Validity Reminder: TN Groundwater Act 2003 Is Repealed",
+      "summary": "The TN Groundwater (Development and Management) Act, 2003 was repealed by TN Act 23 of 2013. Do not cite it as active law in moot memorials.",
+      "impact_tn": "Use TN Panchayats / Municipal rules and executive G.O.s instead.",
+      "source_url": "https://prsindia.org/files/bills_acts/acts_states/tamil-nadu/2003/2003TN3.pdf"
+    }
+  ]
+}
